@@ -17,6 +17,7 @@
 | Isamu Kudo, Kazufumi Tanji, Masahiro Takeoka and Tsuyoshi Yoshida | Benchmarking Distributed Concatenated Steane Codes with Remote CNOT Gates | The 26th Asian Quantum Information Science (AQIS2026) | Daejeon, Korea | 2026, August 24-28 | Poster |
 | Kazufumi Tanji, Dot B. Pio, Shohei Kiryu, Ulrik L. Andersen, and Masahiro Takeoka | Hybrid LCoG: Fast Simulation of Qubit-Oscillator Circuits | Byron Bay Quantum Workshop 2026 (BBQ2026) | Byron Bay Community Centre, Byron Bay, New South Wales, Australia | 2026, November 23-27 | Poster |
 | Haruki Aoki, Shohei Kiryu, Kazufumi Tanji, Masahiro Takeoka, and Junko Ishi-Hayase | Bosonic Quantum Error Correction with Mixed Oscillator States | Byron Bay Quantum Workshop 2026 (BBQ2026) | Byron Bay Community Centre, Byron Bay, New South Wales, Australia | 2026, November 23-27 | Poster |
+| Siddhant Singh, Rikiya Kashiwagi, Kazufumi Tanji, Wojciech Roga, Daniel Bhatti, Masahiro Takeoka, David Elkouss | Fault-tolerant Modular Quantum Computing with Surface Codes Using Single-Shot Emission-Based Hardware | International School and Symposium on Nanodevices and quanTum Technologies (2026) | NTT Atsugi R&D Center, Kanagawa, Japan | 2026, December 1-4 | Talk |
 
 # Japanese conference
 | Author | Title | English Title | Conference | Place | Year and Date | Talk / Poster | award

@@ -9,7 +9,9 @@
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[char]));
   const underlineMe = value => escapeHtml(value).replace(mePattern, '<span class="me">$1</span>');
+  const bibAccents = { '"': "\u0308", "'": "\u0301", "`": "\u0300", "^": "\u0302", "~": "\u0303" };
   const cleanBib = value => value
+    .replace(/\\(["'`^~])\{?([A-Za-z])\}?/g, (_, accent, letter) => (letter + bibAccents[accent]).normalize("NFC"))
     .replace(/\{\{([^{}]+)\}\}/g, "$1").replace(/\{([^{}]+)\}/g, "$1")
     .replace(/---/g, "—").replace(/--/g, "–").trim();
   const bibAuthorList = value => value.split(/\s+and\s+/).map(name => {

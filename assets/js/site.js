@@ -121,7 +121,12 @@
       }
       entries.push(fields); start = end;
     }
-    return entries.sort((a, b) => publicationDateKey(b) - publicationDateKey(a));
+    const arxivKey = item => {
+      const id = (item.eprint || "").match(/^(\d{4})\.(\d+)/);
+      return id ? Number(id[1]) * 1e6 + Number(id[2]) : 0;
+    };
+    // Newest month first; within the same month, newer arXiv IDs first.
+    return entries.sort((a, b) => publicationDateKey(b) - publicationDateKey(a) || arxivKey(b) - arxivKey(a));
   }
 
   function publicationHtml(item) {
